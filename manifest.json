@@ -1,9 +1,9 @@
 {
   "version": "0.3.4",
   "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.4.json",
-  "sha256": "58e476513f2957ac1f4dea3d34f41d1578ae8aa346871c4d6e9fb490c35c7914",
+  "sha256": "7802f5eab5466b0268e0f410d890bd418b6263ee27444ca6321e28e91b608ca3",
   "notes": [
-    "縮小後可選桌面小人或 SAO 條狀選單模塊（可拖、點開展功能）",
+    "縮小主視窗小人留右下角陪伴，旁邊 SAO 玻璃選單操作功能",
     "小人顯示/隱藏開關+快捷鍵，狀態記住",
     "底部字幕與泡泡去重",
     "玻璃地板倒影加強，守護/低幀自動降級",

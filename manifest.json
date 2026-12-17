@@ -1,11 +1,11 @@
 {
-  "version": "0.3.9",
-  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.9.json",
-  "sha256": "c2f5da356c2fc9564912c79f89222e5414a2b8c24a10ecb9f4238dfeaa190e63",
+  "version": "0.3.10",
+  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.10.json",
+  "sha256": "f8fab5bc22f2c11294a4c5eca560be97afa56a1b6853953ec14a5b51fe58ff06",
   "notes": [
-    "模型位置修正：實際邊界置中、腳底精確貼地板",
-    "倒影完整落在可見區、加強清晰玻璃漸層",
-    "含0.3.8全部修復",
+    "人物大小回到主人截圖比例：全身約佔舞台高65%、置中、頭頂留白",
+    "腳底貼80%地平線，倒影完整保留不切",
+    "語言選擇不變",
     "不含模型與聲音"
   ],
   "vocab": {

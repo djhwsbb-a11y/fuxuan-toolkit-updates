@@ -1,10 +1,10 @@
 {
-  "version": "0.3.2",
-  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.2.json",
-  "sha256": "6dba46c7b4ca3841902f969572671c1432144e5cb80e9deb0aedc874c4dcb551",
+  "version": "0.3.3",
+  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.3.json",
+  "sha256": "42f728c97ba5bd5e4ff05ab509e5bdce7446335d24f6d3b6a2bbd4ac19d09307",
   "notes": [
-    "修線上更新失敗（0.2.1 不支援 JSON bundle 且套用目錄指錯）",
-    "0.3.1 起一鍵更新真套用",
+    "底部字幕與泡泡去重，同一句只出現一次",
+    "玻璃地板倒影加強（地平線光圈+鏡面漸層），守護/低幀自動降級",
     "不含模型與聲音"
   ],
   "vocab": {

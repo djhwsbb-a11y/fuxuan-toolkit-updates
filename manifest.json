@@ -1,13 +1,12 @@
 {
-  "version": "0.3.6",
-  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.6.json",
-  "sha256": "e7822f4ca5015496a14d761c69ecbad713617e5b8b67cb523de4b647c8e7afbe",
+  "version": "0.3.7",
+  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.7.json",
+  "sha256": "754c78c7a265868be3e3872d13ab4ee9ade7d59dfe2bb1e01d976c553537b319",
   "notes": [
-    "修復切簡體中文後模型載入失敗 Maximum call stack（翻譯遞迴爆棧）",
-    "模型載入成功不再被介面翻譯錯誤誤報失敗，錯誤訊息繁體中文",
-    "地板倒影不再因視窗隱藏被誤判低幀而消失，重新開啟開關立即恢復",
-    "顯示模式：小人模式/主界面模式，切換記住",
-    "圓形玻璃磨砂選單模塊，主視窗開啟修復",
+    "修泡泡句三語漏譯與動態文字切語言卡舊語言",
+    "倒影幾何對齊腳底地平線",
+    "顯示小人關閉=全部隱藏，不再誤變圓球",
+    "更新包路徑穿越防護（JSON bundle+zip）",
     "不含模型與聲音"
   ],
   "vocab": {

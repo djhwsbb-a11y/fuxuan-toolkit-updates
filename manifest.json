@@ -1,13 +1,13 @@
 {
-  "version": "0.2.1",
-  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.2.1.json",
-  "sha256": "49a1373e7aa8248a3f1e62f206d711ec071bfdbf3265633341aad9fb1104ebfe",
+  "version": "0.3.0",
+  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.0.json",
+  "sha256": "ccb98562c1fb92a0c69b850990fd17931be4809ab1b74f1d3d3df289c28d6e4b",
   "notes": [
-    "修復 Live2D 模型卡在下面",
-    "移除英文選單",
-    "深色改磨砂黑",
-    "翻譯專心模式",
-    "線上更新套用邏輯",
+    "符玄小人系統融入：同一時間只出現一個",
+    "狀態雙向同步",
+    "輸入膠囊/匯報泡泡/字幕/進度鏡像",
+    "全螢幕視線跟隨",
+    "地板倒影與背景選擇",
     "不含模型與聲音"
   ],
   "vocab": {

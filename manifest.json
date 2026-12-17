@@ -1,0 +1,18 @@
+{
+  "version": "0.2.1",
+  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.2.1.json",
+  "sha256": "49a1373e7aa8248a3f1e62f206d711ec071bfdbf3265633341aad9fb1104ebfe",
+  "notes": [
+    "修復 Live2D 模型卡在下面",
+    "移除英文選單",
+    "深色改磨砂黑",
+    "翻譯專心模式",
+    "線上更新套用邏輯",
+    "不含模型與聲音"
+  ],
+  "vocab": {
+    "version": "2026-12-17-round6",
+    "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/game-vocab-import.json",
+    "sha256": "baa2d80570f177fde2bdf4e0ffc7ee57b60219b8ecceb586ec8bb7901de947be"
+  }
+}

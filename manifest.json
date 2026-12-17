@@ -1,16 +1,14 @@
 {
-  "version": "0.3.4",
-  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.4.json",
-  "sha256": "ae79a8ca7ae5b1c1ecffc694f30c422df3e6f0590cae45e39c89c99778599407",
+  "version": "0.3.6",
+  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.6.json",
+  "sha256": "e7822f4ca5015496a14d761c69ecbad713617e5b8b67cb523de4b647c8e7afbe",
   "notes": [
-    "縮小主視窗小人留右下角陪伴，旁邊 SAO 玻璃選單操作功能",
-    "小人顯示/隱藏開關+快捷鍵，狀態記住",
-    "底部字幕與泡泡去重",
-    "玻璃地板倒影加強，守護/低幀自動降級",
-    "介面語言繁體中文/简体中文/English",
-    "外觀只留淺色/深色，平滑過渡",
-    "不含模型與聲音",
-    "遊戲守護手動模式修復，不被其他設定覆寫抖動"
+    "修復切簡體中文後模型載入失敗 Maximum call stack（翻譯遞迴爆棧）",
+    "模型載入成功不再被介面翻譯錯誤誤報失敗，錯誤訊息繁體中文",
+    "地板倒影不再因視窗隱藏被誤判低幀而消失，重新開啟開關立即恢復",
+    "顯示模式：小人模式/主界面模式，切換記住",
+    "圓形玻璃磨砂選單模塊，主視窗開啟修復",
+    "不含模型與聲音"
   ],
   "vocab": {
     "version": "2026-12-17-round6",

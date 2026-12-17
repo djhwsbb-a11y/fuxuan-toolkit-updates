@@ -1,7 +1,7 @@
 {
   "version": "0.3.4",
   "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.4.json",
-  "sha256": "7802f5eab5466b0268e0f410d890bd418b6263ee27444ca6321e28e91b608ca3",
+  "sha256": "ae79a8ca7ae5b1c1ecffc694f30c422df3e6f0590cae45e39c89c99778599407",
   "notes": [
     "縮小主視窗小人留右下角陪伴，旁邊 SAO 玻璃選單操作功能",
     "小人顯示/隱藏開關+快捷鍵，狀態記住",
@@ -9,7 +9,8 @@
     "玻璃地板倒影加強，守護/低幀自動降級",
     "介面語言繁體中文/简体中文/English",
     "外觀只留淺色/深色，平滑過渡",
-    "不含模型與聲音"
+    "不含模型與聲音",
+    "遊戲守護手動模式修復，不被其他設定覆寫抖動"
   ],
   "vocab": {
     "version": "2026-12-17-round6",

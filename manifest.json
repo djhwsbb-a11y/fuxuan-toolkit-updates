@@ -1,7 +1,7 @@
 {
   "version": "0.3.2",
   "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.2.json",
-  "sha256": "ea1da9b923fc95b9211e6d9ffd4d65adf3cb48c24e65a29e9dde529d6e9d97dd",
+  "sha256": "6dba46c7b4ca3841902f969572671c1432144e5cb80e9deb0aedc874c4dcb551",
   "notes": [
     "修線上更新失敗（0.2.1 不支援 JSON bundle 且套用目錄指錯）",
     "0.3.1 起一鍵更新真套用",

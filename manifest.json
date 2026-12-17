@@ -1,12 +1,12 @@
 {
-  "version": "0.3.7",
-  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.7.json",
-  "sha256": "754c78c7a265868be3e3872d13ab4ee9ade7d59dfe2bb1e01d976c553537b319",
+  "version": "0.3.8",
+  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.8.json",
+  "sha256": "8dd65df6c7218f0495604d923701e8ed8831afc9e2417a09c70beb9d3025c72b",
   "notes": [
-    "修泡泡句三語漏譯與動態文字切語言卡舊語言",
-    "倒影幾何對齊腳底地平線",
-    "顯示小人關閉=全部隱藏，不再誤變圓球",
-    "更新包路徑穿越防護（JSON bundle+zip）",
+    "地板倒影真倒影出角色本身：Live2D畫布鏡像翻轉腳下漸層淡出玻璃感",
+    "30fps節流只複製下半身，守護/低幀自動降級",
+    "像素驗證倒影區有角色像素",
+    "含0.3.7全部修復",
     "不含模型與聲音"
   ],
   "vocab": {

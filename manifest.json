@@ -1,17 +1,17 @@
 {
-  "version": "0.3.30",
-  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.30.json",
-  "sha256": "cd95661ceaa34c7c2bc3b0ee44de5b3b70aa644a3571eaccdfaea1c5ebf460c6",
+  "version": "0.3.33",
+  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.33.json",
+  "sha256": "bfff114eb53942d77eacb615b068e6f49fa48cdb7baab8ec8318fe177c8b85ab",
   "notes": [
-    "夜語翻譯 NightTalk 0.3.30",
-    "陪伴性格四選與記憶、陪伴語庫175句",
-    "模型忽大忽小修復、翻譯預設關閉修復",
-    "不含模型與聲音"
+    "夜語翻譯 NightTalk 0.3.33",
+    "客戶版404修復：自動改用已下載模型、非聊天模型不誤用",
+    "陪伴語庫38類、簡體命中、記憶防誤記",
+    "開發版客戶版分開，不含模型與聲音"
   ],
   "vocab": {
     "version": "2026-12-17-round6",
     "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/game-vocab-import.json",
     "sha256": "baa2d80570f177fde2bdf4e0ffc7ee57b60219b8ecceb586ec8bb7901de947be"
   },
-  "signature": "nusA2Gv5TaAEYxaQLCEdo3agxY5YmLS/TzgQa5geU1gLjE7zcAxEZ9JW5NtGV/ZJVmjjHKBC+no8mYsJTIjMBA=="
+  "signature": "MxnqhYVj0e93laxvfo6DgLVgOGtgIpW2IsFxFoBzInSkAl6JLdp9FD0LHNzaJkCQ2FL0AIs16Ga+yAWCjwA3Bg=="
 }

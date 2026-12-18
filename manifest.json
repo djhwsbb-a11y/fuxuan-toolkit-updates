@@ -1,11 +1,11 @@
 {
-  "version": "0.3.42",
-  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.42.json",
-  "sha256": "bb64236eb5dd1237334ed08b975045ed2363714b40ff3ef3b6f4f01f3fdd1dd2",
+  "version": "0.3.54",
+  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.54.json",
+  "sha256": "22b8ce8724930d60990154beba4bda8e9f77fe600cf417cded7af04fe88fc105",
   "notes": [
-    "夜語翻譯 NightTalk 0.3.42",
-    "效能優化、字體大小、著作權、進度條位置修正",
-    "拉斐爾紫色智慧核心動畫、縮放、深紫星雲背景（開發版）",
+    "夜語翻譯 NightTalk 0.3.54",
+    "懸浮模式、載入加速、全選項語音回報",
+    "左邊預覽固定、縮放不閃爍、聊天語庫擴充",
     "開發版客戶版分開，不含模型與聲音"
   ],
   "vocab": {
@@ -13,5 +13,5 @@
     "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/game-vocab-import.json",
     "sha256": "baa2d80570f177fde2bdf4e0ffc7ee57b60219b8ecceb586ec8bb7901de947be"
   },
-  "signature": "fZqwdH4cIwdpD48RjqRuhjI//O4DhZZN8bqza8S+BdsiMMcrPPmbONUSFAGF6+LSGVgXgNTMnQ/3vz0Ap7LGBg=="
+  "signature": "u0aZAqr6Sluu2aqN5AtQoJgUwuSYDrIEuCDT/RpKU1fLmssfGYLeH4BoC2POr2ZzaPmTJcJ49ILohSiUYxV/Cw=="
 }

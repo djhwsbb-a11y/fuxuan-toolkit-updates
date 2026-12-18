@@ -1,16 +1,17 @@
 {
-  "version": "0.3.10",
-  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.10.json",
-  "sha256": "f8fab5bc22f2c11294a4c5eca560be97afa56a1b6853953ec14a5b51fe58ff06",
+  "version": "0.3.24",
+  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.24.json",
+  "sha256": "4de36191829d3b4992e4b929c0d75794bcbc52da6eac4917e225159b9229fda3",
   "notes": [
-    "人物大小回到主人截圖比例：全身約佔舞台高65%、置中、頭頂留白",
-    "腳底貼80%地平線，倒影完整保留不切",
-    "語言選擇不變",
+    "夜語翻譯 NightTalk 粉色 NT 圖標與新名字",
+    "精簡對話框與泡泡：深色磨砂細邊、等待三點、淡入",
+    "含 0.3.11-0.3.23 累積修復：懸浮/主界面模式、倒影縮放、防修改簽章、穩定性",
     "不含模型與聲音"
   ],
   "vocab": {
     "version": "2026-12-17-round6",
     "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/game-vocab-import.json",
     "sha256": "baa2d80570f177fde2bdf4e0ffc7ee57b60219b8ecceb586ec8bb7901de947be"
-  }
+  },
+  "signature": "YVKdU6fESdWkjNHGNwE4aru2YRcJWWh5aO6xSI8K7oN7fJkSP72IZX8w8FG0anFMcSCAN3nBS9KDW6zyexRWAg=="
 }

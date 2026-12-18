@@ -1,11 +1,13 @@
 {
-  "version": "0.3.24",
-  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.24.json",
-  "sha256": "4de36191829d3b4992e4b929c0d75794bcbc52da6eac4917e225159b9229fda3",
+  "version": "0.3.26",
+  "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/fuxuan-toolkit-0.3.26.json",
+  "sha256": "f68086f86d84afb704f6806c26dd2c9dc747d7e88862ab8334dba002ecc6dcdf",
   "notes": [
-    "夜語翻譯 NightTalk 粉色 NT 圖標與新名字",
-    "精簡對話框與泡泡：深色磨砂細邊、等待三點、淡入",
-    "含 0.3.11-0.3.23 累積修復：懸浮/主界面模式、倒影縮放、防修改簽章、穩定性",
+    "夜語翻譯 NightTalk 0.3.26",
+    "輸入框移到底部、名字左下小字、精簡泡泡",
+    "模型頁新增聊天 AI：一鍵本地模型或自填 API",
+    "小人右鍵選單精簡只留常用五項（桌寵端）",
+    "版本同步：VERSION/package/integrity/線上清單一致",
     "不含模型與聲音"
   ],
   "vocab": {
@@ -13,5 +15,5 @@
     "url": "https://raw.githubusercontent.com/djhwsbb-a11y/fuxuan-toolkit-updates/main/game-vocab-import.json",
     "sha256": "baa2d80570f177fde2bdf4e0ffc7ee57b60219b8ecceb586ec8bb7901de947be"
   },
-  "signature": "YVKdU6fESdWkjNHGNwE4aru2YRcJWWh5aO6xSI8K7oN7fJkSP72IZX8w8FG0anFMcSCAN3nBS9KDW6zyexRWAg=="
+  "signature": "dzL8E8xNfeyALmVma6Zz2vcIG1jl+dcxf7kOpG+GLb6ixOVdNRiLb2l0EPWIDCwr2ykQIYHABJHo3Fk/JK2lCA=="
 }
